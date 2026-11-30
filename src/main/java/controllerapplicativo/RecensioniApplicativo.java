@@ -14,7 +14,7 @@ public class RecensioniApplicativo {
 
     public List<Recensione> getMyRecensioniRicevute(int id){
         RecensioneDAO dao = new RecensioneDAO();
-        List<Recensione> list = dao.getRecensioniRicevuteByUtenteID(id);
+        List<Recensione> list = dao.getRecensioniRicevuteByUtenteID(id);//
         OffertaDAO dao2 = new OffertaDAO();
         AnnuncioDAO dao3 = new AnnuncioDAO();
 

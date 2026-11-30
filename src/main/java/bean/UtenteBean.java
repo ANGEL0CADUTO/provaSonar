@@ -28,7 +28,8 @@ public class UtenteBean {
 
 
     private boolean isLogged;
-    public UtenteBean() {
+
+    public UtenteBean() {//Costruttore
         this.isLogged = false;    }
 
 

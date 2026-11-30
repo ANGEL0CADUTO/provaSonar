@@ -35,6 +35,7 @@ public class LoginApplicativo {
        // DatiUtenteDao dao2 = new DatiUtenteDao();
         DatiUtenteDaoInterface dao2 = DAOFactory.getInstance().getDatiUtenteDAO();
         DatiUtente dati = dao2.getDatiUserByInformazioniUtenteID(utente.getInformazioniUtenteID());
+
         DatiUtenteBean datiBean = new DatiUtenteBean();
         datiBean.setIdInformazioniUtente(utente.getInformazioniUtenteID());
         datiBean.setIndirizzo(dati.getIndirizzo());

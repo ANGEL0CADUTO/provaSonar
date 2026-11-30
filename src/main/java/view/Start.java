@@ -15,11 +15,10 @@ public class Start extends Application {
     public void start(Stage primaryStage) throws IOException {
 
         FXMLLoader loader = new FXMLLoader(getClass().getResource("HomePage.fxml"));
-
         UtenteBean utente = new UtenteBean();
-        loader.setControllerFactory(c-> new HomePage(utente));//
-
-        Parent root = loader.load();
+        loader.setControllerFactory(c-> new HomePage(utente));//Passo il Bean al controller grafico
+        Parent root = loader.load();//Legge .fxml e si costruisce Home già con bean
+                                    // invoca inizialize()
         Scene scene = new Scene(root);
 
         primaryStage.setResizable(false);
@@ -27,8 +26,11 @@ public class Start extends Application {
         primaryStage.setScene(scene);
         primaryStage.show();
 
-        FXMLLoader loader2= new FXMLLoader(getClass().getResource("HomePage.fxml"));
-        UtenteBean utente2 = new UtenteBean();
+
+
+
+        FXMLLoader loader2= new FXMLLoader(getClass().getResource("HomePage.fxml"));// secondo Stage per simulare i due compportameti.
+        UtenteBean utente2 = new UtenteBean();                                            //Compratore-Venditore
         loader2.setControllerFactory(c-> new HomePage(utente2));
         Stage primaryStage2 = new Stage();
         Parent root2 = loader2.load();

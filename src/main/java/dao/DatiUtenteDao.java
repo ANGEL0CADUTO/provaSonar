@@ -53,7 +53,7 @@ public class DatiUtenteDao implements DatiUtenteDaoInterface{
 
 
     //RICAVA LE INFORMAZIONI DI UN UTENTE A PARTIRE DALL'IDUTENTE
-    public DatiUtente getDatiUserByInformazioniUtenteID(int id) {
+    public DatiUtente getDatiUserByInformazioniUtenteID(int id) {//
 
         Connection conn = DBConnection.getIstance().connection();
         String query = "SELECT indirizzo,civico,cap FROM informazioniutente WHERE idInformazioniUtente = ?";

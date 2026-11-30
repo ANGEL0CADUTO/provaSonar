@@ -21,7 +21,7 @@ public class LibreriaUtenteControllerApplicativo {
 
         utente.setIdUtente(bean.getIdUtente());
         utente.setEmail(bean.getEmail());
-        utente.setUsername(bean.getPassword());
+        utente.setUsername(bean.getUsername());
         utente.setVotoRecensioni(bean.getVotoRecensione());
         utente.setCredito(bean.getCredito());
 

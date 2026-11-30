@@ -44,7 +44,7 @@ public class UserGuiController extends BaseController{
 
 
     }
-    public void registrazione() throws IOException {
+    public void registrazione() throws IOException {//
 
 
         FXMLLoader loader = new FXMLLoader(getClass().getResource("Registra.fxml"));
@@ -57,7 +57,7 @@ public class UserGuiController extends BaseController{
 
 
     @FXML
-    void goToProfilo(ActionEvent event) throws IOException {
+    void goToProfilo(ActionEvent event) throws IOException {//
 
         if(utenteBean.getUsername() != null) {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("ProfiloUtenteProva.fxml"));
@@ -74,7 +74,7 @@ public class UserGuiController extends BaseController{
     }
 
     @FXML
-    void goToLibreria(ActionEvent event) throws IOException {
+    void goToLibreria(ActionEvent event) throws IOException {//
         if(utenteBean.getUsername() != null) {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("LibreriaUtente.fxml"));
             loader.setControllerFactory(c -> new LibreriaUtenteControllerGrafico(utenteBean));

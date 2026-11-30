@@ -56,6 +56,7 @@ public class ProfiloUtenteGrafico extends UserGuiController {
     private void initialize(){
         ProfiloUtenteApplicativo controllerApp = new ProfiloUtenteApplicativo();
         UtenteBean bean2 = controllerApp.updateVotoAndCreditoByUtenteID(utenteBean.getIdUtente());
+
         utenteBean.setVotoRecensione(bean2.getVotoRecensione());
         utenteBean.setCredito(bean2.getCredito());
 
@@ -145,7 +146,7 @@ public class ProfiloUtenteGrafico extends UserGuiController {
 
 
         }
-    public void goToRecensioni() throws IOException {
+    public void goToRecensioni() throws IOException {//
 
         if(utenteBean.isLogged()){
 

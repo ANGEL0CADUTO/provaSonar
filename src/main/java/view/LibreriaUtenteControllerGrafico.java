@@ -112,14 +112,14 @@ public class LibreriaUtenteControllerGrafico extends UserGuiController  {
 
     //Funzione per istanziare in anticipo le cose per evitare problemi di sincronizzazione(La chiamo nel grafico prima)
     public void inizializzaDati() {
-        nascondiElementiGrafici();
+        nascondiElementiGrafici();//
         inizializzaTabella();
         aggiungiListener();
         inizializzaColonneTabella();
         inizializzaColonnaAzioni();
     }
 
-    private void nascondiElementiGrafici() {
+    private void nascondiElementiGrafici() {//
         titoloTextField.setVisible(false);
         volumeTextField.setVisible(false);
         volumeLabel.setVisible(false);
@@ -195,7 +195,9 @@ public class LibreriaUtenteControllerGrafico extends UserGuiController  {
             }
         } catch (NumberFormatException e) {
             wrongLabel.setText("Inserire i campi correttamente");
+            return;
         }
+
         CopiaMangaBean copiaBean = new CopiaMangaBean();
         copiaBean.setIdUtente(utenteBean.getIdUtente());
         copiaBean.setTitolo(titolo);
@@ -206,6 +208,7 @@ public class LibreriaUtenteControllerGrafico extends UserGuiController  {
 
         LibreriaUtenteControllerApplicativo controllerApp = new LibreriaUtenteControllerApplicativo();
         int chiave = controllerApp.aggiungiManga(copiaBean);
+
         CopiaMangaModel model = new CopiaMangaModel();
         model.setIdCopiaManga(chiave);
         model.setIdUtente(copiaBean.getIdUtente());
