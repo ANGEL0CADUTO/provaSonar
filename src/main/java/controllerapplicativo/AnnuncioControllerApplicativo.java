@@ -35,13 +35,13 @@ public class AnnuncioControllerApplicativo {
 
     public boolean cercaAnnuncio(CopiaMangaBean copiaMangaBean) {
 
-        AnnuncioDAO creaAnnuncio = new AnnuncioDAO();
+        AnnuncioDAO cercaAnnuncio = new AnnuncioDAO();
 
         CopiaMangaModel copiaMangaModel1 = new CopiaMangaModel();
         copiaMangaModel1.setIdCopiaManga(copiaMangaBean.getIdCopiaManga());
 
 
-        return creaAnnuncio.isAnnuncioPresente(copiaMangaModel1);
+        return cercaAnnuncio.isAnnuncioPresente(copiaMangaModel1);
     }
 
 

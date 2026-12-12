@@ -35,6 +35,7 @@ public class RecensioneButtonTableCell extends TableCell<OffertaModel, OffertaMo
                     RecensioneBean dati = new RecensioneBean();
                     dati.setIdOfferta(offerta.getIdOfferta());
                     dati.setRecensitoID(offerta.getUtenteVenditoreID());
+
                     loader.setControllerFactory(c -> new InviaRecensioneGrafico(utenteBean, dati));
                     Parent root = null;
                     root = loader.load();

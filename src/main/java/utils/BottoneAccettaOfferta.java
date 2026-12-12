@@ -31,7 +31,7 @@ public class BottoneAccettaOfferta extends TableCell<OffertaRicevuta, String> {
         // Gestisci l'evento di clic del bottone
         bottone.setOnAction(event -> {
             int index = getIndex();
-            if (index >= 0 && index < array.size()) {
+            if (index >= 0 && index < array.size()) {//prende dati della riga selezionata nella tabella offerte
                 try {
                     OffertaBean offertaBean = new OffertaBean();
                     // Popola offertaBean con i dati necessari utilizzando 'array', 'utenteBean', ecc.

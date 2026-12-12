@@ -60,7 +60,7 @@ public class MieiAcquistiGrafico extends UserGuiController{
 
         recensisciColumn.setCellValueFactory(cellData -> new javafx.beans.property.SimpleObjectProperty<>(cellData.getValue()));
 
-        //DEVO CAPIRE BENE COME PASSARE I DATI
+        
         recensisciColumn.setCellFactory(cellData -> new RecensioneButtonTableCell(data,utenteBean,myAnchorPane));
 
                 mieiAcquistiTable.setItems(data);

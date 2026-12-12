@@ -54,9 +54,11 @@ public class AnnuncioControllerGrafico extends UserGuiController {
                 wrongPrice.setText("Inserisci un prezzo valido");
             }
         }
+
         Date dataCorrente = new Date();
         SimpleDateFormat formatoData = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
         String dataFormattata = formatoData.format(dataCorrente);
+
         AnnuncioControllerApplicativo an = new AnnuncioControllerApplicativo();
 
         boolean esitoRicercaAnuncio = an.cercaAnnuncio(copiaMangaBean);

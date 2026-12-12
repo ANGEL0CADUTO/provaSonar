@@ -94,7 +94,7 @@ public class LibreriaUtenteControllerGrafico extends UserGuiController  {
         inizializzaDati();
     }
 
-    public void goToMieVendite() {
+    public void goToMieVendite() {//
         try {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("MieVendite.fxml"));
             loader.setControllerFactory(c -> new MieVenditeControllerGrafico(utenteBean));

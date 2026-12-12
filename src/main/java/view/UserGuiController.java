@@ -122,7 +122,7 @@ public class UserGuiController extends BaseController{
 
 
     @FXML
-    void goToMieiAnnunci() throws IOException {
+    void goToMieiAnnunci() throws IOException {//arrivato qua
         if(utenteBean.isLogged()) {
             FXMLLoader loader = new FXMLLoader(getClass().getResource("MieiAnnunci.fxml"));
             loader.setControllerFactory(c -> new MieiAnnunciGrafico(utenteBean));
@@ -136,7 +136,7 @@ public class UserGuiController extends BaseController{
     }
 
     @FXML
-    void goToMieiAcquisti() throws IOException{
+    void goToMieiAcquisti() throws IOException{//
 
         if(utenteBean.isLogged()){
 

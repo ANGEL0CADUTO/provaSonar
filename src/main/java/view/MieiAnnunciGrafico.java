@@ -69,7 +69,7 @@ public class MieiAnnunciGrafico extends UserGuiController {
             nOfferteColumn.setCellValueFactory(cellData -> new javafx.beans.property.SimpleStringProperty(String.valueOf(cellData.getValue().getNumeroOfferte())));
             offerteButtonColumn.setCellValueFactory(cellData -> new javafx.beans.property.SimpleStringProperty(""));
 
-            //DEVO CAPIRE BENE COME PASSARE I DATI
+
             offerteButtonColumn.setCellFactory(cellData -> new TableCell<AnnuncioModel, String>() {
                 private BottoneToOfferteRicevute bottone;
 

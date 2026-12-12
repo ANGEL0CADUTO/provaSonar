@@ -32,7 +32,7 @@ public class BottoneToOfferteRicevute extends Button {
                 Scene scene = new Scene(root);
                 stage.setScene(scene);
             } catch (IOException e) {
-                logger.info("Errore in MieiAnnunciGrafico nel cambio pagina " + e.getMessage());
+                logger.info("Errore in OfferteRicevuteGrafico nel cambio pagina " + e.getMessage());
             }
         });
     }
